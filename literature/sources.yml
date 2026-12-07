@@ -1702,6 +1702,41 @@ yugeswardeenoo-2026-11-27:
   notes: "(6,8) 80190, (6,10) 1407672, (7,8) 267512, (11,6) 191656, (14,5) 95790 and (15,5) 103434. The table's legend lists this deposit as (16,5) rather than (15,5); the deposit holds no (16,5) graph."
   added_by: nagayamath
 
+comellas-2026-12-01:
+  string: "Francesc Comellas, December 1, 2026, as listed in his table of largest known (Δ,D)-graphs"
+  date: "2026-12-01"
+  url: "https://web.mat.upc.edu/francesc.comellas/delta-d/desc_g/desc_g4.html#114"
+  notes: "N(11,4) >= 3690, found with OpenAI GPT 6 Astra: the 3444-vertex graph from a double cover of the generalized quadrangle W(9) with a new layer of 246 vertices. The entry page links its edge list."
+  added_by: DreamingOfClouds
+
+rajiv-2026-12-02:
+  string: "Rajiv, R. (2026). Four new lower bounds for the degree-diameter problem from chart lifts and an extension of the split Cayley hexagon H(9). Zenodo."
+  date: "2026-12-02"
+  doi: "https://doi.org/10.5281/zenodo.24762305"
+  notes: "N(15,3) >= 1890, N(16,3) >= 2304, N(15,5) >= 118098 and N(11,6) >= 193673, from the record's description and README table; the edge lists are in its data-and-verification.zip."
+  added_by: DreamingOfClouds
+
+yugeswardeenoo-2026-12-03:
+  string: "D. Yugeswardeenoo, Large graphs of given maximum degree and diameter (Degree-Diameter Problem): 6 constructions, 3 December 2026, Zenodo."
+  date: "2026-12-03"
+  doi: "https://doi.org/10.5281/zenodo.24787217"
+  notes: "(7,9) 1336852, (9,9) 13456702, (10,8) 4574934, (11,8) 9804378, (12,8) 20117979 and (15,7) 9804378, as adjacency lists. Comellas' table, last changed December 5, 2026, lists all six."
+  added_by: DreamingOfClouds
+
+rajiv-2026-12-04:
+  string: "Rajiv, R. (2026). Affine route-chart lifts and edge-pruning constructions for the degree-diameter problem. Zenodo."
+  date: "2026-12-04"
+  doi: "https://doi.org/10.5281/zenodo.24817972"
+  notes: "N(16,4) >= 17010, N(11,5) >= 37698, N(12,5) >= 42525 and N(15,5) >= 122958, from the record's abstract and README table. Comellas' entry page dates the (16,4) graph December 5."
+  added_by: DreamingOfClouds
+
+yugeswardeenoo-2026-12-06:
+  string: "D. Yugeswardeenoo, Large graphs of given maximum degree and diameter (Degree-Diameter Problem): 10 constructions, 6 December 2026, Zenodo."
+  date: "2026-12-06"
+  doi: "https://doi.org/10.5281/zenodo.24894895"
+  notes: "(10,4) 2699, (10,9) 35280175, (11,4) 3783, (11,5) 37711, (11,6) 194758, (11,7) 1211210, (12,5) 43740, (13,4) 7776, (15,3) 1899 and (16,4) 17172, as adjacency lists. Not yet in Comellas' table, last changed December 5, 2026."
+  added_by: DreamingOfClouds
+
 # de Bruijn-Newman
 
 csordas-norfolk-varga-1987:
